@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background-color: #0077b6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.sidebar h1 {
+    margin-bottom: 5px;
+    font-size: 1.8em;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    font-weight: normal;
+    font-size: 1.2em;
+}
+
+.sidebar p {
+    font-size: 0.9em;
+    margin: 10px 0;
+}
+
+.contact-info {
+    margin-top: 15px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #333;
+}
+
+.social-media {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.social-media img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.content {
+    padding: 20px;
+}
+
+.content h2 {
+    font-size: 1.6em;
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+.content p, .content ul {
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.content ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.content ul li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.hobbies {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.hobby {
+    text-align: center;
+    margin: 10px;
+}
+
+.hobby img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #0077b6;
+    color: white;
+    font-size: 0.9em;
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+}
